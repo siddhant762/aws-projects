@@ -8,3 +8,4 @@ Hands-on AWS projects built while studying for the AWS Solutions Architect Assoc
 |---|---|---|
 | 1 | [Custom AWS VPC from Scratch (Sydney, ap-southeast-2)](project1-custom-vpc/) | VPC, subnets, route tables, IGW, NAT, NACLs, security groups, SSM, Flow Logs |
 | 2 | [Highly Available 3-Tier Web App (ALB + Auto Scaling + RDS)](project2-ha-3tier-app/) | ALB, target groups, Auto Scaling, launch templates, instance refresh, RDS MySQL, S3 Gateway endpoint |
+| 3 | [Portfolio site at the edge (S3 + CloudFront + OAC)](project3-portfolio-edge/) · [Live site](https://ds69cl90mq5dn.cloudfront.net) | S3 (private, versioned), CloudFront, Origin Access Control, cache invalidation, lifecycle rules, security headers |

@@ -126,7 +126,7 @@ systemctl enable --now httpd
 
 ## Next
 
-Project 3 (coming up).
+**Next:** [Project 3: Portfolio site at the edge (S3 + CloudFront + OAC)](../project3-portfolio-edge/)
 
 ---
 

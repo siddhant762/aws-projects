@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siddhant Karmacharya | Cloud &amp; Network Engineer</title>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#f59e0b; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+  .wrap { max-width:880px; margin:0 auto; padding:56px 24px; }
+  header h1 { font-size:2.4rem; }
+  header p.role { color:var(--accent); font-weight:600; font-size:1.1rem; margin-top:4px; }
+  header p.intro { color:var(--muted); margin-top:16px; max-width:640px; }
+  h2 { margin:48px 0 16px; font-size:1.4rem; border-left:4px solid var(--accent); padding-left:12px; }
+  .tags span { display:inline-block; background:var(--card); border:1px solid #334155; border-radius:999px; padding:4px 12px; margin:4px 6px 4px 0; font-size:.9rem; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; }
+  .card { background:var(--card); border:1px solid #334155; border-radius:12px; padding:20px; }
+  .card h3 { font-size:1.1rem; margin-bottom:8px; }
+  .card p { color:var(--muted); font-size:.95rem; }
+  .card .status { display:inline-block; margin-top:12px; font-size:.8rem; font-weight:600; color:var(--accent); }
+  a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+  footer { margin-top:56px; color:var(--muted); font-size:.85rem; border-top:1px solid #334155; padding-top:16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Siddhant Karmacharya</h1>
+    <p class="role">Cloud &amp; Network Engineer · Sydney, Australia</p>
+    <p class="intro">Systems, networking and security background, now building on AWS. I'm preparing for the AWS Solutions Architect Associate (SAA-C03) by building real projects, breaking them on purpose, and documenting what I learn.</p>
+  </header>
+
+  <h2>Skills</h2>
+  <div class="tags">
+    <span>AWS VPC</span><span>EC2 &amp; Auto Scaling</span><span>ALB</span><span>RDS</span><span>S3</span><span>CloudFront</span>
+    <span>Networking</span><span>Firewalls</span><span>Security</span><span>Linux</span><span>System Administration</span>
+  </div>
+
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>1. Custom VPC from scratch</h3>
+      <p>2-AZ VPC with public and private subnets, NAT, NACLs vs security groups, SSM access and VPC Flow Logs.</p>
+      <a href="https://github.com/siddhant762/aws-projects/tree/main/project1-custom-vpc">View write-up →</a>
+    </div>
+    <div class="card">
+      <h3>2. Highly available 3-tier app</h3>
+      <p>ALB, Auto Scaling across 2 AZs and RDS MySQL, with self-healing, DB outage and instance refresh tests.</p>
+      <a href="https://github.com/siddhant762/aws-projects/tree/main/project2-ha-3tier-app">View write-up →</a>
+    </div>
+    <div class="card">
+      <h3>3. This site, at the edge</h3>
+      <p>Private S3 bucket served globally through CloudFront with Origin Access Control and HTTPS.</p>
+      <a href="https://github.com/siddhant762/aws-projects/tree/main/project3-portfolio-edge">View write-up →</a>
+    </div>
+  </div>
+
+  <h2>Contact</h2>
+  <p>GitHub: <a href="https://github.com/siddhant762">github.com/siddhant762</a></p>
+
+  <footer>Hosted on Amazon S3 + CloudFront · Site version v3</footer>
+</div>
+</body>
+</html>
