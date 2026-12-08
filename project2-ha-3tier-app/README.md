@@ -127,3 +127,7 @@ systemctl enable --now httpd
 ## Next
 
 Project 3 (coming up).
+
+---
+
+**Previous:** [Project 1: Custom AWS VPC from Scratch (Sydney, ap-southeast-2)](../project1-custom-vpc/)
