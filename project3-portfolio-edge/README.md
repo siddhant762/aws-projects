@@ -192,7 +192,7 @@ The site files are in [`site/`](site/): `index.html` (latest, v3, with this writ
 
 ## Next
 
-**Next:** Project 4: Serverless study app with AI (coming soon).
+**Next:** [Project 4: Serverless SAA-C03 Study API (Lambda + API Gateway + DynamoDB + Bedrock)](../project4-serverless-study-api/README.md)
 
 ---
 
